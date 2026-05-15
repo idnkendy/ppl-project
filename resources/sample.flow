@@ -1,0 +1,26 @@
+WORKFLOW ScholarshipFlow
+
+START
+
+SET level = "HIGH"
+
+IF student.gpa >= 8.5
+AND student.conduct == "GOOD"
+
+THEN
+
+    approve()
+
+    sendEmail()
+
+ELSE
+
+    reject()
+
+ENDIF
+
+saveDatabase()
+
+notifyStudent()
+
+END
